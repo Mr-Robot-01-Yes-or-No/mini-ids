@@ -1,0 +1,4 @@
+scapy==2.5.0
+rich==13.5.0
+colorama==0.4.6
+click==8.1.0

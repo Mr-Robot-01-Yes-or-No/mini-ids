@@ -111,9 +111,6 @@ mini-ids/
 
 ## Ujas Gohil
 
-🔗 GitHub:
-https://github.com/Mr-Robot-01-Yes-or-No
-
 💻 Aspiring Cybersecurity Analyst
 🛡️ Blue-Team & Security Engineering Enthusiast
 🚀 Building Real-World Cybersecurity Projects

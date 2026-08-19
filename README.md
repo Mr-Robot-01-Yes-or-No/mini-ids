@@ -67,17 +67,6 @@ Detection Engineering
 
 ---
 
-# 📸 Project Preview
-
-> Add screenshots inside the `/screenshots` folder and display them here.
-
-```md
-![Dashboard](screenshots/dashboard.png)
-![Alerts](screenshots/alerts.png)
-```
-
----
-
 # 📂 Project Structure
 
 ```bash
